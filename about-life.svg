@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="350" viewBox="0 0 1040 350" fill="none">
+  <defs>
+    <linearGradient id="al-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c16"/>
+      <stop offset="100%" stop-color="#080912"/>
+    </linearGradient>
+
+    <linearGradient id="al-border-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="al-border-pink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="al-ring-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+
+    <linearGradient id="al-ring-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+
+    <linearGradient id="al-ring-3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+
+    <pattern id="al-dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#22d3ee" fill-opacity="0.11"/>
+    </pattern>
+
+    <filter id="al-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <style>
+    .al-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .al-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    @keyframes alCursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .al-cursor { animation: alCursorBlink 1s step-end infinite; }
+
+    @keyframes alFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .al-panel { animation: alFadeIn 0.8s ease-out both; }
+  </style>
+
+  <!-- ====================================================================== -->
+  <!-- LEFT GLASS PANEL: ABOUT ME (Fake Browser + 3 Capability Rows + Laptop) -->
+  <!-- ====================================================================== -->
+  <g transform="translate(0, 0)">
+    <g class="al-panel">
+    <rect width="510" height="350" rx="22" fill="url(#al-bg)"/>
+    <rect width="510" height="350" rx="22" fill="url(#al-dots)"/>
+    <circle cx="420" cy="270" r="95" fill="#22d3ee" fill-opacity="0.08" filter="url(#al-glow)"/>
+    <rect x="0.75" y="0.75" width="508.5" height="348.5" rx="21.5" stroke="url(#al-border-cyan)" stroke-width="1.5"/>
+
+    <!-- Fake Browser Title & URL Bar -->
+    <rect x="18" y="16" width="474" height="32" rx="10" fill="#111426" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="34" cy="32" r="4.2" fill="#ef4444"/>
+    <circle cx="48" cy="32" r="4.2" fill="#f59e0b"/>
+    <circle cx="62" cy="32" r="4.2" fill="#10b981"/>
+    <rect x="84" y="22" width="270" height="20" rx="6" fill="#070913" stroke="#334155" stroke-width="0.8"/>
+    <text x="94" y="36" fill="#94a3b8" font-size="10.5" class="al-mono">github.com/firdouswarsi/about</text>
+    <rect x="284" y="26" width="2" height="12" fill="#22d3ee" class="al-cursor"/>
+
+    <text x="372" y="36" fill="#22d3ee" font-size="10" font-weight="700" class="al-mono">// ABOUT ME</text>
+
+    <!-- Bio Headline + Description -->
+    <text x="22" y="76" fill="#f8fafc" font-size="19" font-weight="800" class="al-sans">Cloud &amp; DevOps Automation</text>
+    <text x="22" y="98" fill="#94a3b8" font-size="12.5" class="al-sans">
+      I provision and automate scalable Microsoft Azure cloud environments
+    </text>
+    <text x="22" y="116" fill="#94a3b8" font-size="12.5" class="al-sans">
+      using Terraform Infrastructure as Code, networking and CI/CD pipelines.
+    </text>
+
+    <!-- 3 Capability Rows with Glowing Icon Tiles -->
+    <g transform="translate(22, 134)">
+      <!-- Row 1: Azure Cloud & Networking -->
+      <rect x="0" y="0" width="335" height="44" rx="10" fill="#101528" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="1"/>
+      <rect x="8" y="7" width="30" height="30" rx="8" fill="#0c4a6e" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <path d="M 16 29 L 22 14 L 27 24 L 22 29 Z" fill="#22d3ee"/>
+      <path d="M 24 14 L 31 29 L 20 29 L 26 24 Z" fill="#38bdf8" fill-opacity="0.85"/>
+      <text x="48" y="20" fill="#f8fafc" font-size="12" font-weight="700" class="al-sans">Azure Cloud Infrastructure</text>
+      <text x="48" y="35" fill="#94a3b8" font-size="10.5" class="al-sans">Hub-Spoke VNets, NSGs, Private Link &amp; Security</text>
+
+      <!-- Row 2: Terraform & Provisioning -->
+      <rect x="0" y="54" width="335" height="44" rx="10" fill="#101528" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="1"/>
+      <rect x="8" y="61" width="30" height="30" rx="8" fill="#2e1065" stroke="#a78bfa" stroke-opacity="0.5"/>
+      <polygon points="16,69 22,66 22,73 16,76" fill="#a78bfa"/>
+      <polygon points="24,69 30,66 30,73 24,76" fill="#8b5cf6"/>
+      <polygon points="16,78 22,75 22,82 16,85" fill="#c4b5fd"/>
+      <text x="48" y="74" fill="#f8fafc" font-size="12" font-weight="700" class="al-sans">Terraform Automation &amp; IaC</text>
+      <text x="48" y="89" fill="#94a3b8" font-size="10.5" class="al-sans">Reusable Modules, Remote State &amp; Azure Policy</text>
+
+      <!-- Row 3: CI/CD & DevSecOps -->
+      <rect x="0" y="108" width="335" height="44" rx="10" fill="#101528" stroke="#f472b6" stroke-opacity="0.3" stroke-width="1"/>
+      <rect x="8" y="115" width="30" height="30" rx="8" fill="#4c0519" stroke="#f472b6" stroke-opacity="0.5"/>
+      <path d="M 15 130 C 15 125 20 125 23 130 C 26 135 31 135 31 130 C 31 125 26 125 23 130 C 20 135 15 135 15 130 Z" fill="none" stroke="#f472b6" stroke-width="1.8"/>
+      <text x="48" y="128" fill="#f8fafc" font-size="12" font-weight="700" class="al-sans">CI/CD Automation &amp; Networking</text>
+      <text x="48" y="143" fill="#94a3b8" font-size="10.5" class="al-sans">Azure DevOps YAML, Validation &amp; Security Gates</text>
+    </g>
+
+    <!-- Stylized Laptop Illustration on Bottom-Right + Signature -->
+    <g transform="translate(372, 198)">
+      <!-- Glowing Screen -->
+      <rect x="8" y="0" width="102" height="66" rx="7" fill="#071226" stroke="#22d3ee" stroke-width="1.5"/>
+      <rect x="13" y="5" width="92" height="56" rx="4" fill="#0c4a6e" fill-opacity="0.45"/>
+      <!-- Cloud glyph on laptop screen -->
+      <path d="M 48 40 C 44 40 41 37 41 33.5 C 41 30.5 43.2 28 46.2 27.5 C 47.6 24 51 21.8 55 21.8 C 60.5 21.8 65 25.8 65.5 31.2 C 68 31.8 69.8 34 69.8 36.6 C 69.8 39.5 67.3 40 64.2 40 Z" fill="#22d3ee" fill-opacity="0.85"/>
+      <!-- Laptop Base -->
+      <polygon points="0,68 118,68 124,78 -6,78" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+      <rect x="46" y="70" width="26" height="3" rx="1.5" fill="#475569"/>
+    </g>
+
+    <text x="24" y="324" fill="#22d3ee" font-size="15" font-weight="700" font-style="italic" class="al-sans">Dream Big ♡</text>
+    </g>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!-- RIGHT GLASS PANEL: WHAT I BUILD + STORY CAROUSEL + DAILY RINGS -->
+  <!-- ====================================================================== -->
+  <g transform="translate(530, 0)">
+    <g class="al-panel">
+    <rect width="510" height="350" rx="22" fill="url(#al-bg)"/>
+    <rect width="510" height="350" rx="22" fill="url(#al-dots)"/>
+    <circle cx="110" cy="140" r="95" fill="#a78bfa" fill-opacity="0.09" filter="url(#al-glow)"/>
+    <rect x="0.75" y="0.75" width="508.5" height="348.5" rx="21.5" stroke="url(#al-border-pink)" stroke-width="1.5"/>
+
+    <!-- Header -->
+    <text x="22" y="34" fill="#a78bfa" font-size="10.5" font-weight="700" letter-spacing="1.2" class="al-mono">// WHAT I BUILD &amp; FOCUS</text>
+    <text x="22" y="58" fill="#f8fafc" font-size="18.5" font-weight="800" class="al-sans">What I Build</text>
+
+    <!-- 4 What-I-Build Chips (2x2 clean grid) -->
+    <g transform="translate(22, 72)">
+      <rect x="0" y="0" width="226" height="28" rx="8" fill="#101528" stroke="#22d3ee" stroke-opacity="0.35"/>
+      <circle cx="13" cy="14" r="3.5" fill="#22d3ee"/>
+      <text x="24" y="18" fill="#e2e8f0" font-size="11.5" font-weight="600" class="al-sans">Enterprise Cloud Infrastructure</text>
+
+      <rect x="238" y="0" width="226" height="28" rx="8" fill="#101528" stroke="#a78bfa" stroke-opacity="0.35"/>
+      <circle cx="251" cy="14" r="3.5" fill="#a78bfa"/>
+      <text x="262" y="18" fill="#e2e8f0" font-size="11.5" font-weight="600" class="al-sans">Secure Zero-Trust Deployments</text>
+
+      <rect x="0" y="36" width="226" height="28" rx="8" fill="#101528" stroke="#f472b6" stroke-opacity="0.35"/>
+      <circle cx="13" cy="50" r="3.5" fill="#f472b6"/>
+      <text x="24" y="54" fill="#e2e8f0" font-size="11.5" font-weight="600" class="al-sans">Reusable Terraform Automation</text>
+
+      <rect x="238" y="36" width="226" height="28" rx="8" fill="#101528" stroke="#10b981" stroke-opacity="0.35"/>
+      <circle cx="251" cy="50" r="3.5" fill="#10b981"/>
+      <text x="262" y="54" fill="#e2e8f0" font-size="11.5" font-weight="600" class="al-sans">Reliable &amp; Resilient Systems</text>
+    </g>
+
+    <!-- Story-Style Engineering Interests Carousel (Crossfades every 4s, 12s loop) -->
+    <g transform="translate(22, 150)">
+      <rect x="0" y="0" width="464" height="96" rx="14" fill="#0b0f1f" stroke="#334155" stroke-width="1"/>
+
+      <!-- 3 Instagram-Style Segment Progress Bars -->
+      <rect x="14" y="11" width="140" height="3.5" rx="1.75" fill="#1e293b"/>
+      <rect x="14" y="11" width="140" height="3.5" rx="1.75" fill="#22d3ee">
+        <animate attributeName="width" values="0;140;140;0;0" keyTimes="0;0.33;0.99;0.995;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+
+      <rect x="162" y="11" width="140" height="3.5" rx="1.75" fill="#1e293b"/>
+      <rect x="162" y="11" width="0" height="3.5" rx="1.75" fill="#a78bfa">
+        <animate attributeName="width" values="0;0;140;140;0" keyTimes="0;0.33;0.66;0.99;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+
+      <rect x="310" y="11" width="140" height="3.5" rx="1.75" fill="#1e293b"/>
+      <rect x="310" y="11" width="0" height="3.5" rx="1.75" fill="#f472b6">
+        <animate attributeName="width" values="0;0;140;0" keyTimes="0;0.66;0.99;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Slide 1 (Visible by default statically) -->
+      <g opacity="1">
+        <animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;0.31;0.34;0.64;0.68;0.97;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+        <rect x="16" y="28" width="52" height="52" rx="12" fill="#082f49" stroke="#22d3ee" stroke-width="1"/>
+        <path d="M 32 60 L 42 38 L 52 54 L 41 60 Z" fill="#22d3ee"/>
+        <text x="82" y="47" fill="#22d3ee" font-size="11" font-weight="700" class="al-mono">INTEREST 01 // CLOUD ARCHITECTURE</text>
+        <text x="82" y="68" fill="#f8fafc" font-size="13.5" font-weight="700" class="al-sans">Designing Azure Hub-and-Spoke Topologies</text>
+      </g>
+
+      <!-- Slide 2 -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.32;0.35;0.64;0.67;0.98;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+        <rect x="16" y="28" width="52" height="52" rx="12" fill="#2e1065" stroke="#a78bfa" stroke-width="1"/>
+        <polygon points="33,46 42,41 42,51 33,56" fill="#a78bfa"/>
+        <polygon points="44,46 53,41 53,51 44,56" fill="#c4b5fd"/>
+        <text x="82" y="47" fill="#a78bfa" font-size="11" font-weight="700" class="al-mono">INTEREST 02 // IAC &amp; PIPELINES</text>
+        <text x="82" y="68" fill="#f8fafc" font-size="13.5" font-weight="700" class="al-sans">Modular Terraform &amp; Multi-Stage YAML CI/CD</text>
+      </g>
+
+      <!-- Slide 3 -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.33;0.64;0.67;0.70;0.97;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+        <rect x="16" y="28" width="52" height="52" rx="12" fill="#4c0519" stroke="#f472b6" stroke-width="1"/>
+        <path d="M 32 58 L 38 48 L 44 53 L 52 40" fill="none" stroke="#f472b6" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="82" y="47" fill="#f472b6" font-size="11" font-weight="700" class="al-mono">INTEREST 03 // OBSERVABILITY &amp; DR</text>
+        <text x="82" y="68" fill="#f8fafc" font-size="13.5" font-weight="700" class="al-sans">Log Analytics KQL, Alerts &amp; Site Recovery</text>
+      </g>
+    </g>
+
+    <!-- 3 Daily Engineering Rings at Bottom (Matching Blueprint Rings) -->
+    <g transform="translate(22, 260)">
+      <!-- Ring 1: Terraform -->
+      <g transform="translate(68, 38)">
+        <circle cx="0" cy="0" r="28" fill="none" stroke="#1e293b" stroke-width="5.5"/>
+        <circle cx="0" cy="0" r="28" fill="none" stroke="url(#al-ring-1)" stroke-width="5.5" stroke-dasharray="176" stroke-dashoffset="18" stroke-linecap="round" transform="rotate(-90)">
+          <animate attributeName="stroke-dashoffset" values="176;18;18;176" keyTimes="0;0.3;0.9;1" dur="6s" begin="0s" repeatCount="indefinite"/>
+        </circle>
+        <text x="0" y="-1" text-anchor="middle" fill="#f8fafc" font-size="11" font-weight="800" class="al-mono">90%</text>
+        <text x="0" y="11" text-anchor="middle" fill="#22d3ee" font-size="8.5" font-weight="600" class="al-sans">Terraform</text>
+      </g>
+
+      <!-- Ring 2: Azure -->
+      <g transform="translate(232, 38)">
+        <circle cx="0" cy="0" r="28" fill="none" stroke="#1e293b" stroke-width="5.5"/>
+        <circle cx="0" cy="0" r="28" fill="none" stroke="url(#al-ring-2)" stroke-width="5.5" stroke-dasharray="176" stroke-dashoffset="26" stroke-linecap="round" transform="rotate(-90)">
+          <animate attributeName="stroke-dashoffset" values="176;26;26;176" keyTimes="0;0.35;0.9;1" dur="6s" begin="0s" repeatCount="indefinite"/>
+        </circle>
+        <text x="0" y="-1" text-anchor="middle" fill="#f8fafc" font-size="11" font-weight="800" class="al-mono">85%</text>
+        <text x="0" y="11" text-anchor="middle" fill="#a78bfa" font-size="8.5" font-weight="600" class="al-sans">Azure</text>
+      </g>
+
+      <!-- Ring 3: CI/CD -->
+      <g transform="translate(396, 38)">
+        <circle cx="0" cy="0" r="28" fill="none" stroke="#1e293b" stroke-width="5.5"/>
+        <circle cx="0" cy="0" r="28" fill="none" stroke="url(#al-ring-3)" stroke-width="5.5" stroke-dasharray="176" stroke-dashoffset="35" stroke-linecap="round" transform="rotate(-90)">
+          <animate attributeName="stroke-dashoffset" values="176;35;35;176" keyTimes="0;0.4;0.9;1" dur="6s" begin="0s" repeatCount="indefinite"/>
+        </circle>
+        <text x="0" y="-1" text-anchor="middle" fill="#f8fafc" font-size="11" font-weight="800" class="al-mono">80%</text>
+        <text x="0" y="11" text-anchor="middle" fill="#f472b6" font-size="8.5" font-weight="600" class="al-sans">CI/CD</text>
+      </g>
+    </g>
+    </g>
+  </g>
+</svg>

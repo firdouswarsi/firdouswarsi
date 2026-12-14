@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="235" viewBox="0 0 1040 235" fill="none">
+  <defs>
+    <linearGradient id="p1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c16"/>
+      <stop offset="100%" stop-color="#080a14"/>
+    </linearGradient>
+    <linearGradient id="p1-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.4"/>
+    </linearGradient>
+    <pattern id="p1-dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#22d3ee" fill-opacity="0.1"/>
+    </pattern>
+  </defs>
+  <style>
+    .p1-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .p1-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes p1Flow { to { stroke-dashoffset: -24; } }
+    .p1-flow { stroke-dasharray: 6 6; animation: p1Flow 1.8s linear infinite; }
+  </style>
+
+  <rect width="1040" height="235" rx="20" fill="url(#p1-bg)"/>
+  <rect width="1040" height="235" rx="20" fill="url(#p1-dots)"/>
+  <rect x="0.75" y="0.75" width="1038.5" height="233.5" rx="19.5" stroke="url(#p1-border)" stroke-width="1.5"/>
+
+  <!-- Left Details -->
+  <g transform="translate(28, 26)">
+    <rect x="0" y="0" width="110" height="24" rx="12" fill="#082f49" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <text x="14" y="16" fill="#22d3ee" font-size="10.5" font-weight="800" class="p1-mono">PROJECT 01</text>
+    <text x="122" y="16" fill="#64748b" font-size="11" class="p1-mono">firdouswarsi/azure-enterprise-landing-zone</text>
+
+    <text x="0" y="54" fill="#f8fafc" font-size="22" font-weight="800" class="p1-sans">Enterprise Azure Landing Zone</text>
+
+    <text x="0" y="82" fill="#94a3b8" font-size="12.5" class="p1-sans">Enterprise cloud foundation with management groups, subscriptions,</text>
+    <text x="0" y="100" fill="#94a3b8" font-size="12.5" class="p1-sans">networking, identity and access management, governance policies</text>
+    <text x="0" y="118" fill="#94a3b8" font-size="12.5" class="p1-sans">and reusable Terraform infrastructure.</text>
+
+    <!-- Tech Tags -->
+    <g transform="translate(0, 146)">
+      <rect x="0" y="0" width="68" height="26" rx="7" fill="#10172a" stroke="#22d3ee" stroke-opacity="0.45"/>
+      <text x="16" y="17" fill="#e0f2fe" font-size="11" font-weight="600" class="p1-sans">Azure</text>
+
+      <rect x="76" y="0" width="84" height="26" rx="7" fill="#10172a" stroke="#a78bfa" stroke-opacity="0.45"/>
+      <text x="14" y="17" fill="#ede9fe" font-size="11" font-weight="600" class="p1-sans" transform="translate(76,0)">Terraform</text>
+
+      <rect x="168" y="0" width="92" height="26" rx="7" fill="#10172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="14" y="17" fill="#e0f2fe" font-size="11" font-weight="600" class="p1-sans" transform="translate(168,0)">Networking</text>
+
+      <rect x="268" y="0" width="62" height="26" rx="7" fill="#10172a" stroke="#f472b6" stroke-opacity="0.45"/>
+      <text x="14" y="17" fill="#fce7f3" font-size="11" font-weight="600" class="p1-sans" transform="translate(268,0)">RBAC</text>
+
+      <rect x="338" y="0" width="96" height="26" rx="7" fill="#10172a" stroke="#10b981" stroke-opacity="0.45"/>
+      <text x="14" y="17" fill="#d1fae5" font-size="11" font-weight="600" class="p1-sans" transform="translate(338,0)">Azure Policy</text>
+    </g>
+  </g>
+
+  <!-- Right Enterprise Architecture Diagram -->
+  <g transform="translate(532, 20)">
+    <rect x="0" y="0" width="484" height="195" rx="14" fill="#060812" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="14" y="20" fill="#22d3ee" font-size="9.5" font-weight="700" class="p1-mono">HUB-AND-SPOKE + CAF GOVERNANCE</text>
+
+    <!-- Governance Top Layer -->
+    <rect x="24" y="32" width="436" height="30" rx="7" fill="#1e1b4b" fill-opacity="0.55" stroke="#a78bfa" stroke-opacity="0.6"/>
+    <text x="242" y="51" text-anchor="middle" fill="#ede9fe" font-size="10.5" font-weight="700" class="p1-sans">Management Groups · Azure Policy · RBAC · Managed Identity</text>
+
+    <!-- Flow Connectors Down -->
+    <line x1="120" y1="62" x2="120" y2="88" stroke="#22d3ee" stroke-width="1.5" class="p1-flow"/>
+    <line x1="364" y1="62" x2="364" y2="88" stroke="#22d3ee" stroke-width="1.5" class="p1-flow"/>
+
+    <!-- Hub VNet Box -->
+    <rect x="24" y="88" width="204" height="86" rx="9" fill="#082f49" fill-opacity="0.45" stroke="#22d3ee" stroke-width="1.2"/>
+    <text x="36" y="106" fill="#22d3ee" font-size="10" font-weight="800" class="p1-mono">HUB VNET (10.100.0.0/16)</text>
+    <rect x="36" y="114" width="84" height="22" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="78" y="129" text-anchor="middle" fill="#e0f2fe" font-size="9.5" class="p1-sans">Azure Firewall</text>
+    <rect x="128" y="114" width="88" height="22" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="172" y="129" text-anchor="middle" fill="#e0f2fe" font-size="9.5" class="p1-sans">Bastion Host</text>
+    <rect x="36" y="142" width="180" height="22" rx="5" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="126" y="157" text-anchor="middle" fill="#ddd6fe" font-size="9.5" class="p1-sans">Private DNS Zones &amp; Route Tables</text>
+
+    <!-- Bidirectional VNet Peering -->
+    <line x1="228" y1="131" x2="262" y2="131" stroke="#f472b6" stroke-width="2" class="p1-flow"/>
+    <text x="245" y="122" text-anchor="middle" fill="#f472b6" font-size="8" font-weight="700" class="p1-mono">PEER</text>
+
+    <!-- Spoke VNet Box -->
+    <rect x="262" y="88" width="198" height="86" rx="9" fill="#172554" fill-opacity="0.45" stroke="#818cf8" stroke-width="1.2"/>
+    <text x="274" y="106" fill="#a78bfa" font-size="10" font-weight="800" class="p1-mono">SPOKE VNET (10.101.0.0/16)</text>
+    <rect x="274" y="114" width="174" height="22" rx="5" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="361" y="129" text-anchor="middle" fill="#e0e7ff" font-size="9.5" class="p1-sans">App Subnet + NSG + UDR (0.0.0.0/0)</text>
+    <rect x="274" y="142" width="174" height="22" rx="5" fill="#0f172a" stroke="#10b981" stroke-opacity="0.5"/>
+    <text x="361" y="157" text-anchor="middle" fill="#d1fae5" font-size="9.5" class="p1-sans">Data Subnet · Private Endpoints</text>
+  </g>
+</svg>
